@@ -1,0 +1,216 @@
+checkin_id,member_name,branch,workout_type,duration_minutes,trainer_assigned,checkin_date
+78,Waqas Ali,F-10,Yoga,81,Yes,2026-07-16
+141,Sara Khan,DHA,Cardio,60,No,2026-07-10
+22,Sadia Bibi,F-10,Cardio,27,No,2026-02-08
+176,Ayesha Malik,Bahria Town,Yoga,77,No,2026-03-23
+125,Nida Yousaf,F-10,CrossFit,84,Yes,2026-05-15
+34,Mehwish Iqbal,Bahria Town,Weights,53,No,2026-01-03
+55,Bilal Ahmed,I-8,Yoga,62,Yes,2026-03-05
+66,Kashif Mehmood,I-8,Cardio,51,No,2026-02-26
+138,Ayesha Malik,DHA,Yoga,25,Yes,2026-01-07
+8,Fatima Noor,I-8,Weights,79,Yes,2026-06-27
+90,Bilal Ahmed,Bahria Town,Cardio,71,Yes,2026-08-14
+46,Mehwish Iqbal,DHA,Yoga,71,Yes,2026-04-14
+2,,F-10,Weights,49,Yes,2026-04-23
+73,Ali Raza,I-8,CrossFit,51,No,2026-08-18
+185,,Bahria Town,CrossFit,90,Yes,2026-02-10
+154,Kashif Mehmood,Bahria Town,Weights,-18,No,2026-01-12
+24,Bilal Ahmed,F-10,Cardio,89,Yes,2026-04-06
+23,Usman Tariq,DHA,Weights,74,No,2026-04-28
+161,Faisal Khan,Bahria Town,Cardio,40,Yes,2026-07-03
+143,Ayesha Malik,DHA,Cardio,70,No,2026-04-11
+17,Hina Shahid,I-8,Yoga,87,No,2026-04-18
+64,Hamza Sheikh,F-10,Weights,79,No,2026-03-20
+50,Usman Tariq,F-10,Weights,80,Yes,2026-08-14
+67,Tariq Javed,Bahria Town,CrossFit,-15,Yes,2026-07-27
+71,Usman Tariq,Bahria Town,Yoga,55,No,2026-01-17
+163,Bilal Ahmed,F-10,Yoga,32,No,2026-03-05
+47,Kashif Mehmood,I-8,Yoga,71,Yes,2026-05-10
+20,Sara Khan,F-10,Weights,55,Yes,2026-03-24
+100,Waqas Ali,DHA,Cardio,38,Yes,2026-02-16
+33,Rabia Anwar,F-10,Weights,53,Yes,2026-03-09
+111,Nida Yousaf,F-10,Yoga,61,Yes,2026-04-05
+159,Tariq Javed,DHA,Yoga,68,No,2026-03-27
+52,Sadia Bibi,DHA,Cardio,51,Yes,2026-08-05
+94,Hamza Sheikh,Bahria Town,Yoga,73,No,2026-04-15
+75,Usman Tariq,I-8,Weights,47,No,2026-05-04
+186,Kashif Mehmood,DHA,CrossFit,72,Yes,2026-03-11
+110,Usman Tariq,I-8,Cardio,25,No,2026-01-19
+40,Fatima Noor,F-10,CrossFit,24,Yes,2026-04-27
+58,Nida Yousaf,DHA,CrossFit,88,Yes,2026-08-08
+25,Sadia Bibi,I-8,CrossFit,27,Yes,2026-07-09
+3,Rabia Anwar,DHA,Yoga,20,Yes,2026-07-11
+80,Ayesha Malik,DHA,Weights,86,No,2026-05-28
+15,Nida Yousaf,F-10,Yoga,,No,2026-05-08
+92,Hamza Sheikh,DHA,CrossFit,,Yes,2026-03-10
+48,Usman Tariq,Bahria Town,CrossFit,76,Yes,2026-08-26
+105,Fatima Noor,F-10,CrossFit,50,Yes,2026-04-15
+4,Omar Farooq,Bahria Town,Cardio,31,No,2026-06-20
+184,Fatima Noor,I-8,Yoga,85,Yes,2026-03-08
+134,Fatima Noor,Bahria Town,Yoga,,Yes,2026-07-03
+21,Tariq Javed,I-8,CrossFit,72,Yes,2026-07-12
+177,Waqas Ali,F-10,Yoga,75,Yes,2026-02-22
+195,Zainab Hussain,Bahria Town,CrossFit,51,Yes,2026-05-13
+65,Amna Siddiqui,F-10,Weights,59,Yes,2026-05-19
+165,Omar Farooq,I-8,CrossFit,34,Yes,2026-05-04
+56,Zainab Hussain,I-8,Weights,28,No,2026-08-14
+180,Waqas Ali,Bahria Town,CrossFit,29,No,2026-07-11
+193,Bilal Ahmed,I-8,CrossFit,73,Yes,2026-06-20
+114,Rabia Anwar,DHA,Cardio,53,No,2026-06-22
+112,Rabia Anwar,Bahria Town,Yoga,41,No,2026-05-24
+60,Waqas Ali,F-10,CrossFit,-18,Yes,2026-08-06
+104,Ahmed Raza,Bahria Town,Yoga,67,Yes,2026-07-19
+175,Faisal Khan,F-10,CrossFit,30,Yes,2026-05-11
+1,,Bahria Town,Weights,48,Yes,2026-02-19
+127,Bilal Ahmed,I-8,Cardio,36,No,2026-07-20
+83,Sara Khan,Bahria Town,CrossFit,29,No,2026-04-14
+61,Sara Khan,Bahria Town,Weights,78,No,2026-05-25
+43,Omar Farooq,Bahria Town,Cardio,33,No,2026-06-14
+144,,F-10,Weights,64,Yes,2026-04-04
+13,Ali Raza,F-10,Yoga,63,No,2026-03-15
+192,Rabia Anwar,Bahria Town,CrossFit,51,No,2026-05-15
+30,Kashif Mehmood,Bahria Town,CrossFit,60,Yes,2026-01-15
+119,Zainab Hussain,F-10,Yoga,89,No,2026-01-13
+128,Faisal Khan,DHA,Cardio,34,Yes,2026-07-15
+169,,DHA,Yoga,52,No,2026-02-12
+124,Fatima Noor,I-8,CrossFit,87,Yes,2026-08-15
+31,Amna Siddiqui,F-10,Cardio,88,No,2026-03-12
+76,Usman Tariq,Bahria Town,Weights,,Yes,2026-05-02
+170,Zainab Hussain,F-10,Yoga,,No,2026-03-27
+18,Usman Tariq,DHA,Yoga,76,No,2026-02-08
+194,Hamza Sheikh,Bahria Town,Yoga,71,No,2026-02-11
+175,Faisal Khan,F-10,CrossFit,30,Yes,2026-05-11
+35,Sadia Bibi,F-10,Cardio,62,No,2026-03-24
+69,Sadia Bibi,Bahria Town,Yoga,51,Yes,2026-05-15
+26,Waqas Ali,DHA,Weights,44,Yes,2026-01-24
+28,,I-8,CrossFit,35,Yes,2026-01-20
+109,Kashif Mehmood,F-10,CrossFit,56,Yes,2026-06-08
+33,Rabia Anwar,F-10,Weights,53,Yes,2026-03-09
+136,Fatima Noor,Bahria Town,Cardio,26,Yes,2026-02-09
+57,Sara Khan,DHA,CrossFit,22,No,2026-08-01
+96,Faisal Khan,F-10,Yoga,58,No,2026-03-15
+101,Omar Farooq,DHA,Cardio,62,No,2026-06-21
+175,Faisal Khan,F-10,CrossFit,30,Yes,2026-05-11
+6,,I-8,Yoga,30,Yes,2026-07-09
+199,Ali Raza,DHA,Weights,53,No,2026-06-02
+19,,F-10,Weights,,Yes,2026-04-03
+168,Sadia Bibi,F-10,Yoga,28,Yes,2026-07-28
+94,Hamza Sheikh,Bahria Town,Yoga,73,No,2026-04-15
+151,Faisal Khan,Bahria Town,Yoga,56,No,2026-01-26
+70,Zainab Hussain,DHA,Yoga,23,No,2026-03-16
+187,Bilal Ahmed,Bahria Town,Weights,90,Yes,2026-03-14
+74,Faisal Khan,Bahria Town,Yoga,78,No,2026-04-04
+140,Sadia Bibi,DHA,Weights,84,No,2026-02-13
+116,Bilal Ahmed,DHA,Yoga,72,Yes,2026-01-10
+167,Faisal Khan,I-8,Yoga,,No,2026-04-19
+93,,DHA,Cardio,48,Yes,2026-08-04
+102,Hina Shahid,F-10,Cardio,50,No,2026-04-24
+141,Sara Khan,DHA,Cardio,60,No,2026-07-10
+198,Tariq Javed,F-10,Yoga,83,No,2026-05-18
+157,Fatima Noor,I-8,CrossFit,25,Yes,2026-08-20
+41,Waqas Ali,I-8,Weights,23,No,2026-06-09
+143,Ayesha Malik,DHA,Cardio,70,No,2026-04-11
+115,Omar Farooq,Bahria Town,Cardio,49,No,2026-04-21
+89,Ayesha Malik,Bahria Town,CrossFit,83,No,2026-01-15
+27,,DHA,Weights,27,Yes,2026-03-03
+142,Ayesha Malik,Bahria Town,Weights,78,No,2026-02-14
+194,Hamza Sheikh,Bahria Town,Yoga,71,No,2026-02-11
+99,Hamza Sheikh,F-10,Weights,84,No,2026-02-28
+120,Omar Farooq,F-10,CrossFit,31,Yes,2026-01-26
+188,Faisal Khan,F-10,Cardio,86,Yes,2026-03-11
+146,Tariq Javed,DHA,Yoga,60,Yes,2026-08-15
+72,Usman Tariq,DHA,CrossFit,50,No,2026-08-26
+139,Mehwish Iqbal,I-8,Yoga,57,Yes,2026-08-24
+32,Bilal Ahmed,Bahria Town,Yoga,40,No,2026-01-22
+191,Ali Raza,Bahria Town,Weights,73,Yes,2026-08-21
+25,Sadia Bibi,I-8,CrossFit,27,Yes,2026-07-09
+62,Sadia Bibi,F-10,CrossFit,22,Yes,2026-06-08
+171,Waqas Ali,DHA,Weights,-19,Yes,2026-05-07
+166,Sara Khan,DHA,Cardio,34,No,2026-01-21
+91,Sara Khan,Bahria Town,CrossFit,76,Yes,2026-05-18
+88,Sadia Bibi,DHA,Cardio,80,No,2026-06-22
+118,Ayesha Malik,DHA,Yoga,24,Yes,2026-08-15
+45,Rabia Anwar,I-8,Yoga,-15,No,2026-02-24
+164,Sara Khan,DHA,Weights,80,Yes,2026-02-01
+97,Rabia Anwar,Bahria Town,CrossFit,78,Yes,2026-04-19
+160,Usman Tariq,I-8,Yoga,26,No,2026-02-23
+196,Amna Siddiqui,I-8,Yoga,60,Yes,2026-08-17
+54,Hina Shahid,I-8,Yoga,86,Yes,2026-05-15
+72,Usman Tariq,DHA,CrossFit,50,No,2026-08-26
+197,Waqas Ali,Bahria Town,CrossFit,-17,No,2026-04-07
+16,Sara Khan,F-10,Cardio,82,Yes,2026-03-22
+121,Ahmed Raza,I-8,Weights,28,Yes,2026-04-27
+96,Faisal Khan,F-10,Yoga,58,No,2026-03-15
+181,Omar Farooq,F-10,Cardio,43,No,2026-02-09
+53,Waqas Ali,Bahria Town,CrossFit,84,No,2026-03-24
+106,Omar Farooq,F-10,CrossFit,56,Yes,2026-02-15
+200,,I-8,Yoga,90,No,2026-08-25
+108,Hina Shahid,DHA,Yoga,57,No,2026-01-27
+81,Tariq Javed,Bahria Town,Cardio,32,Yes,2026-04-09
+113,Ahmed Raza,DHA,Cardio,38,Yes,2026-07-28
+178,Kashif Mehmood,I-8,Cardio,38,No,2026-01-05
+49,Fatima Noor,Bahria Town,Yoga,31,Yes,2026-05-08
+174,Waqas Ali,DHA,Yoga,43,No,2026-06-26
+147,Mehwish Iqbal,F-10,Yoga,-19,No,2026-01-02
+9,Sara Khan,F-10,Yoga,71,Yes,2026-06-07
+63,Bilal Ahmed,F-10,Cardio,51,Yes,2026-03-08
+38,Zainab Hussain,Bahria Town,CrossFit,39,Yes,2026-03-26
+98,Kashif Mehmood,DHA,Cardio,60,No,2026-07-22
+135,Hamza Sheikh,F-10,Cardio,87,No,2026-08-11
+44,Amna Siddiqui,F-10,CrossFit,44,No,2026-01-17
+123,Omar Farooq,F-10,Cardio,,Yes,2026-06-01
+172,Sara Khan,F-10,Yoga,59,No,2026-05-02
+14,Ali Raza,Bahria Town,Weights,84,No,2026-04-05
+59,Omar Farooq,F-10,CrossFit,63,No,2026-03-27
+148,Nida Yousaf,F-10,Cardio,84,Yes,2026-08-26
+149,Tariq Javed,Bahria Town,CrossFit,84,Yes,2026-08-04
+68,Hina Shahid,Bahria Town,CrossFit,39,No,2026-08-15
+179,Bilal Ahmed,Bahria Town,Yoga,69,Yes,2026-03-22
+153,Tariq Javed,Bahria Town,Yoga,70,Yes,2026-05-18
+7,Waqas Ali,Bahria Town,Weights,67,No,2026-02-20
+162,Zainab Hussain,Bahria Town,Cardio,,No,2026-04-13
+79,Bilal Ahmed,F-10,Weights,39,No,2026-02-08
+150,Ahmed Raza,F-10,Weights,25,No,2026-08-17
+107,Nida Yousaf,Bahria Town,CrossFit,52,No,2026-04-13
+29,Bilal Ahmed,Bahria Town,Yoga,46,No,2026-04-09
+173,Usman Tariq,F-10,Yoga,54,No,2026-07-13
+85,Ayesha Malik,Bahria Town,CrossFit,54,No,2026-08-03
+95,Rabia Anwar,I-8,Weights,28,No,2026-06-26
+5,Omar Farooq,DHA,Cardio,-14,No,2026-04-23
+160,Usman Tariq,I-8,Yoga,26,No,2026-02-23
+189,Zainab Hussain,Bahria Town,Cardio,52,No,2026-03-21
+145,Hamza Sheikh,I-8,Weights,29,No,2026-08-25
+182,Omar Farooq,I-8,Yoga,82,Yes,2026-02-15
+126,,DHA,CrossFit,74,No,2026-08-03
+137,Waqas Ali,DHA,CrossFit,73,Yes,2026-06-14
+87,Omar Farooq,I-8,CrossFit,86,No,2026-03-19
+130,Omar Farooq,I-8,CrossFit,-7,Yes,2026-07-04
+87,Omar Farooq,I-8,CrossFit,86,No,2026-03-19
+152,,F-10,CrossFit,56,Yes,2026-06-03
+77,Sara Khan,I-8,CrossFit,33,No,2026-08-16
+190,Mehwish Iqbal,F-10,Weights,39,No,2026-01-27
+158,Mehwish Iqbal,DHA,Weights,88,No,2026-04-12
+101,Omar Farooq,DHA,Cardio,62,No,2026-06-21
+42,Bilal Ahmed,Bahria Town,Yoga,85,No,2026-01-04
+82,Bilal Ahmed,I-8,Cardio,,No,2026-08-10
+157,Fatima Noor,I-8,CrossFit,25,Yes,2026-08-20
+84,Ayesha Malik,I-8,Yoga,-10,No,2026-05-15
+31,Amna Siddiqui,F-10,Cardio,88,No,2026-03-12
+132,Amna Siddiqui,F-10,Weights,39,Yes,2026-02-12
+156,Mehwish Iqbal,F-10,Cardio,63,Yes,2026-07-05
+39,Fatima Noor,F-10,Weights,62,No,2026-04-09
+117,Hina Shahid,I-8,Weights,69,No,2026-03-14
+133,Rabia Anwar,Bahria Town,Weights,74,Yes,2026-05-01
+122,Zainab Hussain,I-8,Cardio,55,Yes,2026-03-18
+86,,DHA,Yoga,,Yes,2026-01-25
+183,Fatima Noor,DHA,Cardio,60,Yes,2026-05-10
+36,Waqas Ali,DHA,Cardio,-9,Yes,2026-06-19
+10,Hina Shahid,DHA,Weights,53,No,2026-07-19
+12,Fatima Noor,DHA,Cardio,69,No,2026-05-18
+11,Kashif Mehmood,I-8,CrossFit,31,Yes,2026-03-21
+129,Zainab Hussain,DHA,CrossFit,73,No,2026-07-11
+103,Bilal Ahmed,F-10,Cardio,76,No,2026-01-02
+131,Nida Yousaf,F-10,Yoga,35,No,2026-01-10
+155,Mehwish Iqbal,I-8,Yoga,82,Yes,2026-03-03
+51,Tariq Javed,DHA,CrossFit,71,Yes,2026-02-25
+37,Rabia Anwar,I-8,Cardio,59,Yes,2026-06-07
